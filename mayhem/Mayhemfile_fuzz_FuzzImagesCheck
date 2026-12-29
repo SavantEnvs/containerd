@@ -1,0 +1,6 @@
+project: savantenvs/containerd
+target: fuzz_FuzzImagesCheck
+cmds:
+  - cmd: /mayhem/fuzz_FuzzImagesCheck
+    libfuzzer: true
+    timeout: 30

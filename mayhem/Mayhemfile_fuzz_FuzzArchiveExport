@@ -1,0 +1,6 @@
+project: savantenvs/containerd
+target: fuzz_FuzzArchiveExport
+cmds:
+  - cmd: /mayhem/fuzz_FuzzArchiveExport
+    libfuzzer: true
+    timeout: 30

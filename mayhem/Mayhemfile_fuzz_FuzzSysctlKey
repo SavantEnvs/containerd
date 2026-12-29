@@ -1,0 +1,6 @@
+project: savantenvs/containerd
+target: fuzz_FuzzSysctlKey
+cmds:
+  - cmd: /mayhem/fuzz_FuzzSysctlKey
+    libfuzzer: true
+    timeout: 30

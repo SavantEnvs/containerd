@@ -1,0 +1,6 @@
+project: savantenvs/containerd
+target: fuzz_FuzzCSWalk
+cmds:
+  - cmd: /mayhem/fuzz_FuzzCSWalk
+    libfuzzer: true
+    timeout: 30

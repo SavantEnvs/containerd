@@ -1,0 +1,6 @@
+project: savantenvs/containerd
+target: fuzz_FuzzDiffCompare
+cmds:
+  - cmd: /mayhem/fuzz_FuzzDiffCompare
+    libfuzzer: true
+    timeout: 30

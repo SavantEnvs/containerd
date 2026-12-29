@@ -1,0 +1,6 @@
+project: savantenvs/containerd
+target: fuzz_FuzzDecompressStream
+cmds:
+  - cmd: /mayhem/fuzz_FuzzDecompressStream
+    libfuzzer: true
+    timeout: 30

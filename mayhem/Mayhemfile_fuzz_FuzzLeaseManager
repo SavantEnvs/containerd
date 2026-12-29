@@ -1,0 +1,6 @@
+project: savantenvs/containerd
+target: fuzz_FuzzLeaseManager
+cmds:
+  - cmd: /mayhem/fuzz_FuzzLeaseManager
+    libfuzzer: true
+    timeout: 30

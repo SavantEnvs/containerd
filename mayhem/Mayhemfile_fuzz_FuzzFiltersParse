@@ -1,0 +1,6 @@
+project: savantenvs/containerd
+target: fuzz_FuzzFiltersParse
+cmds:
+  - cmd: /mayhem/fuzz_FuzzFiltersParse
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,6 @@
+project: savantenvs/containerd
+target: fuzz_FuzzContentStoreWriter
+cmds:
+  - cmd: /mayhem/fuzz_FuzzContentStoreWriter
+    libfuzzer: true
+    timeout: 30

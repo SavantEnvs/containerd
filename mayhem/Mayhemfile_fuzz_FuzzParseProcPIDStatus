@@ -1,0 +1,6 @@
+project: savantenvs/containerd
+target: fuzz_FuzzParseProcPIDStatus
+cmds:
+  - cmd: /mayhem/fuzz_FuzzParseProcPIDStatus
+    libfuzzer: true
+    timeout: 30

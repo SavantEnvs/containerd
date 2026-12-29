@@ -1,0 +1,7 @@
+project: savantenvs/containerd
+target: fuzz_FuzzImportIndex
+cmds:
+  - cmd: /mayhem/fuzz_FuzzImportIndex
+    libfuzzer: true
+    dictionary: /mayhem/contrib/fuzz/fuzz_FuzzImportIndex.dict
+    timeout: 30

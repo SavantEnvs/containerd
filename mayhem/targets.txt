@@ -1,0 +1,27 @@
+# <mayhem target> <go fuzz func> <package dir>
+# Upstream's native testing.F harnesses (what OSS-Fuzz's contrib/fuzz/oss_fuzz_build.sh builds), except
+# FuzzContainerdImport, FuzzCRIServer and FuzzInteg*: those start a daemon and skip unless uid 0.
+fuzz_apply FuzzApply contrib/fuzz
+fuzz_FuzzImportIndex FuzzImportIndex contrib/fuzz
+fuzz_FuzzArchiveExport FuzzArchiveExport contrib/fuzz
+fuzz_FuzzCSWalk FuzzCSWalk contrib/fuzz
+fuzz_FuzzDiffApply FuzzDiffApply contrib/fuzz
+fuzz_FuzzDiffCompare FuzzDiffCompare contrib/fuzz
+fuzz_FuzzImagesCheck FuzzImagesCheck contrib/fuzz
+fuzz_FuzzExchange FuzzExchange contrib/fuzz
+fuzz_FuzzImageStore FuzzImageStore contrib/fuzz
+fuzz_FuzzLeaseManager FuzzLeaseManager contrib/fuzz
+fuzz_FuzzContainerStore FuzzContainerStore contrib/fuzz
+fuzz_FuzzContentStore FuzzContentStore contrib/fuzz
+fuzz_FuzzContentStoreWriter FuzzContentStoreWriter plugins/content/local
+fuzz_FuzzDecompressStream FuzzDecompressStream pkg/archive/compression
+fuzz_FuzzFiltersParse FuzzFiltersParse pkg/filters
+fuzz_FuzzParseProcPIDStatus FuzzParseProcPIDStatus pkg/cap
+fuzz_FuzzLoadDefaultProfile FuzzLoadDefaultProfile contrib/apparmor
+fuzz_FuzzParseAuth FuzzParseAuth internal/cri/server/images
+fuzz_FuzzSysctlKey FuzzSysctlKey cmd/containerd-shim-sandboxed-runc-v2/sandbox
+fuzz_FuzzFetcher FuzzFetcher core/remotes/docker
+fuzz_FuzzConvertManifest FuzzConvertManifest core/remotes/docker
+fuzz_FuzzParseAuthHeader FuzzParseAuthHeader core/remotes/docker/auth
+fuzz_FuzzParseHostsFile FuzzParseHostsFile core/remotes/docker/config
+fuzz_FuzzSendAndReceive FuzzSendAndReceive core/transfer/streaming

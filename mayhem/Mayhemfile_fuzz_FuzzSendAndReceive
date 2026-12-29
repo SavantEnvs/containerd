@@ -1,0 +1,6 @@
+project: savantenvs/containerd
+target: fuzz_FuzzSendAndReceive
+cmds:
+  - cmd: /mayhem/fuzz_FuzzSendAndReceive
+    libfuzzer: true
+    timeout: 30
